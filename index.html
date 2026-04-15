@@ -1,0 +1,786 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stela Terra</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖌️</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Stela Terra</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li class="nav-item"><a href="#galeria" class="nav-link">Galeria</a></li>
+                <li class="nav-item"><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+                <li class="nav-item"><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="Fotos/Artista1.jpg" alt="" class="hero-bg-img">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Stela Terra</h1>
+            <p class="hero-subtitle">Artista, Arteira, Artesã</p>
+            <p class="hero-tagline">"Acredito no Upcycling e na capacidade dos objetos contarem histórias"</p>
+            <a href="#galeria" class="hero-btn">Ver Obras</a>
+        </div>
+        <div class="hero-scroll">
+            <a href="#sobre"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-grid">
+                <div class="sobre-images">
+                    <div class="image-stack">
+                        <div class="image-main">
+                            <img src="Fotos/Artista1.jpg" alt="Stela Terra em seu ateliê" class="img-responsive">
+                        </div>
+                        <div class="image-secondary">
+                            <img src="Fotos/Artista2.jpg" alt="Stela Terra - Artista Plástica" class="img-responsive">
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-content">
+                    <h2 class="section-title">Sobre Mim</h2>
+                    <div class="sobre-text">
+                        <p>Olá! Sou Stela Terra, e minha relação com a arte vai muito além das telas e pincéis. Sou artista, arteira, artesã — cada definição carrega um pedacinho do que faço e de como me expresso no mundo.</p>
+                        
+                        <p>Acredito profundamente no <strong>Upcycling</strong> — essa capacidade transformadora de pegar algo que seria descartado e dar uma nova vida, um novo significado. Cada objeto tem uma história para contar, e meu trabalho é ajudar essas histórias a ganharem forma e cor.</p>
+                        
+                        <p>Meus quadros nascem dessa filosofia: misturar técnicas tradicionais da pintura com materiais resgatados, criando obras que são ao mesmo tempo arte e narrativa. Cada piece é única, carregada de intencionalidade e respeito pelo meio ambiente.</p>
+                        
+                        <p>Minha arte é um convite para ver beleza onde outros não veem, para valorizar o processo tanto quanto o resultado final, e para se encantar com as possibilidades infinitas da criatividade humano.</p>
+                    </div>
+                    <div class="sobre-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Obras Criadas</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">∞</span>
+                            <span class="stat-label">Histórias Contadas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" class="galeria">
+        <div class="container">
+            <h2 class="section-title">Galeria de Obras</h2>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="quadros">Quadros</button>
+                <button class="filter-btn" data-filter="velas">Velas</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (1).jpeg" alt="Obra 1" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Técnica mista com materiais reciclados</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="velas">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Velas (1).jpg" alt="Vela 1" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Vela artesanal feita à mão</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (2).jpeg" alt="Obra 2" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Acrílica sobre tela com elementos resgatados</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (3).jpeg" alt="Obra 3" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Óleo sobre madeira recuperada</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="velas">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Velas (2).jpg" alt="Vela 2" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Aroma e decoração única</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (4).jpeg" alt="Obra 4" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Colagem e pintura com materiais reciclados</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (5).jpeg" alt="Obra 5" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Técnica mista sobre papel artesanal</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (6).jpeg" alt="Obra 6" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">0,9 x 1,20m</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="velas">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Velas (3).jpg" alt="Vela 3" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Design exclusivo</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (7).jpeg" alt="Obra 7" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Materiais reciclados e pintura</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (8).jpeg" alt="Obra 8" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Arte abstrata com técnicas mistas</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="velas">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Velas (4).jpg" alt="Vela 4" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Cores e texturas</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (9).jpeg" alt="Obra 9" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Inspirada na natureza</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (10).jpeg" alt="Obra 10" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">1,0 x 1,5m</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="velas">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Velas (5).jpg" alt="Vela 5" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Peça decorativa artesanal</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (11).jpeg" alt="Obra 11" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Abstracionismo e cor</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (12).jpeg" alt="Obra 12" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">0,9 x 1,2m + 0,9 x 0,3m</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (13).jpeg" alt="Obra 13" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Transformação de materiais</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="velas">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Velas (6).jpg" alt="Vela 6" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Arte em cera</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (14).jpeg" alt="Obra 14" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">0,5 x 0,9m</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (15).jpeg" alt="Obra 15" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Paisagem natural</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="velas">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Velas (7).jpg" alt="Vela 7" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Iluminação especial</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (16).jpeg" alt="Obra 16" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Arte sustentável</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (17).jpeg" alt="Obra 17" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Formas e cores</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (18).jpeg" alt="Obra 18" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Flora e fauna</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (19).jpeg" alt="Obra 19" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Reutilização criativa</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (20).jpeg" alt="Obra 20" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Composição abstrata</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (21).jpeg" alt="Obra 21" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Beleza natural</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (22).jpeg" alt="Obra 22" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Novo significado</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (23).jpeg" alt="Obra 23" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Texturas e formas</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (24).jpeg" alt="Obra 24" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Cenário natural</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (25).jpeg" alt="Obra 25" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Histórias em objetos</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (26).jpeg" alt="Obra 26" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Arte contemporânea</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (27).jpeg" alt="Obra 27" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Inspiração verde</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (28).jpeg" alt="Obra 28" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Metamorfose artística</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (29).jpeg" alt="Obra 29" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Movimento e cor</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (30).jpeg" alt="Obra 30" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">1,0 x 1,5m</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (31).jpeg" alt="Obra 31" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Ressignificação</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (32).jpeg" alt="Obra 32" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Geometria abstrata</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (33).jpeg" alt="Obra 33" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">1,0 x 1,5m</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (34).jpeg" alt="Obra 34" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Ecologia artística</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (35).jpeg" alt="Obra 35" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Liberdade criativa</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (36).jpeg" alt="Obra 36" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Horizonte natural</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (26).jpeg" alt="Obra 26" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Arte contemporânea</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (27).jpeg" alt="Obra 27" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Inspiração verde</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (28).jpeg" alt="Obra 28" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Metamorfose artística</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (29).jpeg" alt="Obra 29" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Movimento e cor</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (30).jpeg" alt="Obra 30" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">1,0 x 1,5m</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (31).jpeg" alt="Obra 31" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Ressignificação</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (32).jpeg" alt="Obra 32" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Geometria abstrata</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (33).jpeg" alt="Obra 33" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">1,0 x 1,5m</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (34).jpeg" alt="Obra 34" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Ecologia artística</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (35).jpeg" alt="Obra 35" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Liberdade criativa</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (35).jpeg" alt="Obra 35" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Liberdade criativa</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="quadros">
+                    <div class="gallery-item-content">
+                        <img src="Fotos/Quadros (36).jpeg" alt="Obra 36" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <p class="gallery-desc">Horizonte natural</p>
+                            <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="depoimentos">
+        <div class="container">
+            <h2 class="section-title">Depoimentos</h2>
+            <p class="section-subtitle">O que dizem sobre minha arte</p>
+            
+            <div class="depoimentos-grid">
+                <div class="depoimento-card">
+                    <div class="depoimento-quote">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="depoimento-text">"As obras da Stela têm uma energia única. Cada peça conta uma história que transcende o visual e toca a alma. O upcycling em suas mãos se transforma em pura poesia."</p>
+                    <div class="depoimento-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Maria Silva" class="depoimento-avatar">
+                        <div class="depoimento-info">
+                            <h4 class="depoimento-name">Maria Silva</h4>
+                            <p class="depoimento-role">Colecionadora de Arte</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="depoimento-quote">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="depoimento-text">"Comprei um quadro da Stela e foi transformador. A forma como ela trabalha com materiais reciclados mostra que arte e consciência ambiental podem caminhar juntas de forma linda."</p>
+                    <div class="depoimento-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="João Costa" class="depoimento-avatar">
+                        <div class="depoimento-info">
+                            <h4 class="depoimento-name">João Costa</h4>
+                            <p class="depoimento-role">Arquiteto</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="depoimento-quote">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="depoimento-text">"A exposição da Stela foi um divisor de águas para nossa galeria. Sua arte provoca reflexão e encantamento simultaneamente. Uma artista visionária!"</p>
+                    <div class="depoimento-author">
+                        <img src="https://images.unsplash.com/photo-1573497019940-188680641961?w=100&h=100&fit=crop" alt="Ana Rodrigues" class="depoimento-avatar">
+                        <div class="depoimento-info">
+                            <h4 class="depoimento-name">Ana Rodrigues</h4>
+                            <p class="depoimento-role">Curadora de Arte</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2 class="section-title">Contato</h2>
+            <p class="section-subtitle">Vamos conversar sobre arte, encomendas ou colaborações</p>
+            
+            <div class="contato-info">
+                <div class="contato-item">
+                    <div class="contato-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="contato-details">
+                        <h4>Instagram</h4>
+                        <a href="https://instagram.com/stelacterra" target="_blank">@stelacterra</a>
+                    </div>
+                </div>
+
+                <div class="contato-item">
+                    <div class="contato-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="contato-details">
+                        <h4>WhatsApp</h4>
+                        <a href="https://wa.me/5553981592256" target="_blank">+55 (53) 98159-2256</a>
+                    </div>
+                </div>
+
+                <div class="contato-item">
+                    <div class="contato-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="contato-details">
+                        <h4>Encomendas</h4>
+                        <p>Entre em contato para encomendas personalizadas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p>&copy; 2024 Stela Terra. Todos os direitos reservados.</p>
+                </div>
+                <div class="footer-right">
+                    <a href="https://instagram.com/stelacterra" target="_blank" class="footer-social">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/5553981592256" target="_blank" class="footer-social">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+        <button class="lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
