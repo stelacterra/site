@@ -3,7 +3,8 @@
     "allow": [
       "Bash(start *)",
       "Bash(python *)",
-      "Bash(powershell *)"
+      "Bash(powershell *)",
+      "Bash(node *)"
     ]
   },
   "$version": 3
